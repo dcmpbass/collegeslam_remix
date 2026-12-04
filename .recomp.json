@@ -1,0 +1,14 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "College Slam",
+  "system": "PS1",
+  "type": "decomp",
+  "status": "paused",
+  "project": "collegeslam_remix",
+  "toolchain": "splat",
+  "original": {
+    "region": "USA",
+    "serial": "SLUS-00196"
+  },
+  "notes": "Matching progress is 25.79% bytes · 893/1,244 functions as of December 3, 2026. Work on the listed target is paused. Splat is the planned export layout."
+}
